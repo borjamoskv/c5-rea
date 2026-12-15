@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "C5-REA"
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+authors:
+  - family-names: "Moskv"
+    given-names: "Borja"
+    alias: "borjamoskv"
+    # orcid: "https://orcid.org/0000-000X-XXXX-XXXX"
+repository-code: "https://github.com/borjamoskv/c5-rea"
+abstract: "Clean-room structural inspector for native binaries and Electron archives, paired with an existence-gap firewall for AI agents."
+keywords:
+  - "reverse-engineering"
+  - "binary-analysis"
+  - "electron"
+  - "asar"
+  - "mach-o"
+  - "mcp"
+  - "ai-agents"
+license: MIT
+version: "2.0.0"
+date-released: "2026-10-24"
